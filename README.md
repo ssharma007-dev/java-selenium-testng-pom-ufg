@@ -7,7 +7,8 @@ Set your `APPLITOOLS_API_KEY` as an environment variable.
 Follow the steps shown below:
 ![Step 1](public/img.png)
 
-![img.png](img.png)
+
+![img_1.png](public/img_1.png)
 
 
 
